@@ -1,0 +1,112 @@
+body {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/*make the header appear at the center*/
+.name {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-align: center;
+    font-size: large;
+}
+
+/*make the github link appear at the center*/
+.social-link {
+    text-align: center;
+}
+
+/*change the a tag from blue to black*/
+a {
+    color: black;
+}
+
+/*make the a tag turn blue when hovered over it*/
+a:hover {
+    background-color: rgb(137, 215, 235);
+    transition: 0.15s;
+}
+
+.about-me {
+    font-size: large;
+}
+
+h4 {
+    font-size: large;
+}
+
+/*make the image and the text be in a grid*/
+.project1 {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 15px;
+    align-items: start;
+}
+
+.project1 img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.project1 p {
+    font-size: large;
+    margin: 0;
+}
+
+.project2 {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 15px;
+    align-items: start;
+}
+
+.project2 img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.project2 p {
+    font-size: large;
+    margin: 0;
+}
+
+/*align the closing tag at the center*/
+.closing-tag {
+    text-align: center;
+    font-size: larger;
+    margin-top: 10px;
+}
+
+/*make the website responsive to different devices*/
+@media (max-width: 768px) {
+    .project1 {
+        grid-template-columns: 1fr;  
+        gap: 10px;                 
+    }
+
+    .project2 {
+        grid-template-columns: 1fr;  
+        gap: 10px; 
+    }
+
+    .project1 img {
+        width: 100%;                 
+        height: auto;
+    }
+
+    .project2 img {
+        width: 100%;                
+        height: auto;
+    }
+
+    .project1 p {
+        padding: 0 10px;
+    }
+
+    .project2 p {
+        padding: 0 10px;
+    }
+}
